@@ -1,0 +1,65 @@
+1. Certified constants
+     k = 9:
+       H      [0.4946063640125550405004382332518558, 0.4946063640125550405004382332526447]  width 7.9e-31
+       t      [0.3221047115501569801341670660886575, 0.3221047115501569940119548739031143]  width 1.4e-17
+       u      [1.108125364763177074170029039788648, 1.108125364763177074170029039889622]  width 1.0e-28
+       a      [2.000200509570044813157041670926513, 2.000200509570085067747657957396278]  width 4.0e-14
+       R      [2.009738055787248575408429839160135, 2.009738055787248575408429839625523]  width 4.7e-28
+       lam_re [0.2061572112403019914574120352415245, 0.2061572112403020089125319113995998]  width 1.7e-17
+       lam_im [0.6177422880882381520808697306713565, 0.6177422880882381815571225653405889]  width 2.9e-17
+PASS k = 9: |H_k - 0.49460636401255504| < 2e-16 (printed error bound)
+PASS k = 9: the h-box lies in the printed range 0.49460636401255504 +- 1e-16
+PASS k = 9: |a_k - 2.00020051| < 1e-7
+PASS k = 9: |R_k - 2.009738056| < 1e-9
+PASS k = 9: the t-box lies within 1e-11 of the printed centre 0.32210471155015699
+PASS k = 9: the u-box lies within 1e-11 of the printed centre 1.10812536476317707
+PASS k = 9: critical mode within 1e-7 of 0.20615721 + 0.61774229i in each component
+PASS k = 9: .4836 < H_k < .494607
+PASS k = 9: a_k < R_k
+PASS k = 9: H_k (R_k + 1) < pi/2: real modes (at most r + 1) are safe
+PASS k = 9: R_k = -1/Re S_2(u_k, H_k) (interval overlap)
+     k = 10:
+       H      [0.4945528077727348425885199545016643, 0.4945528077727348425885199545024532]  width 7.9e-31
+       t      [0.2921725364392578905983962036142956, 0.2921725364392579044761840114287524]  width 1.4e-17
+       u      [1.108225879141838283420027940914631, 1.108225879141838283420027941015605]  width 1.0e-28
+       a      [2.002767034039118435733239130522262, 2.002767034039172099696446358711838]  width 5.4e-14
+       R      [2.010737074926998280900905732770294, 2.010737074926998280900905733235828]  width 4.7e-28
+       lam_re [0.1701647195063015761109882693416739, 0.1701647195063015920448527130674749]  width 1.6e-17
+       lam_im [0.5657441812398676031437458215259141, 0.5657441812398676323773149081286345]  width 2.9e-17
+PASS k = 10: |H_k - 0.49455280777273484| < 2e-16 (printed error bound)
+PASS k = 10: the h-box lies in the printed range 0.49455280777273484 +- 1e-16
+PASS k = 10: |a_k - 2.00276703| < 1e-7
+PASS k = 10: |R_k - 2.010737075| < 1e-9
+PASS k = 10: the t-box lies within 1e-11 of the printed centre 0.29217253643925790
+PASS k = 10: the u-box lies within 1e-11 of the printed centre 1.10822587914183828
+PASS k = 10: critical mode within 1e-7 of 0.17016472 + 0.56574418i in each component
+PASS k = 10: .4836 < H_k < .494607
+PASS k = 10: a_k < R_k
+PASS k = 10: H_k (R_k + 1) < pi/2: real modes (at most r + 1) are safe
+PASS k = 10: R_k = -1/Re S_2(u_k, H_k) (interval overlap)
+PASS pi/10 > .314 (sector bound t >= pi/n for n = 10)
+2. Removing the infinite tails (every h in [.4836, .494607])
+PASS 1/h^2 - 2/h > .044: [0.04409, 0.140249]
+PASS 1/(3h) - 1/(60h) = 19/(60h) > .63: [0.639472, 0.655578]
+PASS with sin t < t - t^3/6 + t^5/120: U > 1 + t^2(1/h^2 - 2/h) + t^4/(3h) - t^6/(60h) >= 1 + .044t^2 + .63t^4 on (0,1] (exact)
+PASS Bernoulli: U^j >= U^25 > 1 + 25(.044 t^2 + .63 t^4) >= 1 + t^2 + 2t^4 (j >= 25)
+PASS (1 + x + 2x^2)(1 - x/2)^2 - 1 = x^2 (x - 1)(x - 5/2)/2 >= 0 on [0,1] (exact): 1 + t^2 + 2t^4 >= (1 - t^2/2)^(-2)
+PASS cos t >= 1 - t^2/2 > 0 on [0,1] (alternating series), so (1 - t^2/2)^(-2) >= sec^2 t and G_j <= sec t |z|^(-j) < 1
+PASS m - sin t > 0 on [1, pi/2] for every h in the range, so U = 1 + m^2 - 2m sin t decreases in h
+PASS U(t, .494607) > 1.29^2 on [1, pi/2] (571 cells), hence |z| > 1.29 for every h <= .494607
+PASS m = t/h < (pi/2)/.4836 < 3.25
+PASS 3.25/1.29 < 3: |G_j| <= |z|^(-j)(1 + j m s/|z|) < 1.29^(-j)(1 + 3j)
+PASS 1.29^(-25)(1 + 3*25) < 1 (exact)
+PASS 1.29(1 + 3j) - (1 + 3(j + 1)) = .87j - 2.71 > 0 for j >= 4 (exact): 1.29^(-j)(1 + 3j) decreases, < 1 for all j >= 25
+PASS 0 < t <= .1: phi = atan(md/(1 - ms)) < .212: [0.0, 0.208085]
+PASS 24(.212) + 2(.1) < 2 pi: G_j = |z|^(-j) cos(t + j phi)/d < 1 for 3 <= j <= 24
+PASS 0 < t <= .1: Z >= 3 - 4ms > 0
+3. Tests (floating point)
+PASS test n = 10: home-share witnesses (r = a_k, 2.007, R_k) have lag H_k (max deviation 1.0e-15)
+PASS test n = 10: 4000 random split economies, a_k <= r <= R_k: min lag/H_k = 1.019315
+PASS test n = 11: home-share witnesses (r = a_k, 2.007, R_k) have lag H_k (max deviation 0.0e+00)
+PASS test n = 11: 4000 random split economies, a_k <= r <= R_k: min lag/H_k = 1.028339
+PASS test n = 14: home-share witnesses (r = a_k, 2.007, R_k) have lag H_k (max deviation 5.6e-17)
+PASS test n = 14: 4000 random split economies, a_k <= r <= R_k: min lag/H_k = 1.049110
+PASS test: sector bound |arg lambda| <= pi/2 - pi/n on 3000 random economies (min slack 0.00e+00)
+RESULT: PASS

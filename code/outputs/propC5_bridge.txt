@@ -1,0 +1,20 @@
+--- 1. inputs of the base case
+PASS R*_89 = (88 + R_10) H_10/89 = [0.50016924438313, 0.50016924438313] < .50016925 (Theorem B.2)
+PASS B_90 >= (1 + e0/90) min_k L(1/k, q(e0)) = min([0.5001211917347, 0.5001211917347], [0.5001211917347, 0.5001211917347]) > .50012119 (convexity in 1/k, Lemma C.1)
+PASS endpoint e = .05: length 72 gives (1 + .05/90) L(1/72, 1/21) = [0.5001210877365, 0.5001210877365] < .50012119
+PASS (n + e0)/(n + .05) increases with n, so the endpoint .05 is excluded for every n >= 90
+PASS 90 - 89(.50016925)/.50012119 = 0.9914474 > 90/90.78 = 0.9914078 (exact)
+--- 2. facts behind the endpoint tests
+PASS D_k'(e) = -[(k-1)(1-e^2)+1]/[(1+e)^2((k-1)(1+e)+1)^2] < 0 for 0 <= e < 1 (sympy)
+PASS D_k(e) = 1 - e/[(1+e)((k-1)(1+e)+1)] (sympy)
+PASS d/de [(1+e/k)/(1+e/90)] = 90(90-k)/(k(90+e)^2) > 0 for k < 90 (sympy)
+PASS (y^-2 - b/y)'' = 2(3 - by)/y^4 > 0 when by < 3 (sympy); b <= 2 tau <= 2(.50012119) and 1.78 b < 3
+PASS 1.78 tau <= 1.78(.50012119) < 1, so each factor of the cycle product grows with m
+PASS alpha = 2 pi/k <= 2 pi/14 < 1 and T^2 < .09 < tau(e) for e <= .78
+PASS 206 consecutive closed rational cells cover [1/20, 39/50]; lengths 72 at 1/20 down to 14 at 39/50, steps of one (the text's table has 206 cells)
+     smallest slack in (30): 1.011e-12; in (31): 5.471e-10 (exact rationals, printed in floating point)
+PASS every cell passes 0 < T < min(.3, 2 pi/k), T < 6/k, (30) at its right end and (31) with D_k(left) and tau(right), in exact rational arithmetic
+     cells per length: 72: 72, 71: 29, 70: 16, 69: 10, 68: 8, 67: 5, 66: 4, 65: 4, 64: 3, 63: 2, 62: 2, 61: 2, 60: 2, 14: 2; every other length one cell
+     narrowest cell: 5.589e-06 (length 72); switch points (first five): 5071537/100000000, 2575519/50000000, 5233077/100000000, 2658889/50000000, 675659/12500000
+     wrote code/outputs/bridge_cells.csv
+RESULT: PASS

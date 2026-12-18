@@ -1,0 +1,53 @@
+PASS Theorem 7.1, n = 2: the nonzero mode of D(I - P) is g1 P12 + g2 P21 <= g1 + g2 = 2 (2000 random allocations and P), equality at the swap, so R_2* = pi/4 for every allocation
+PASS Theorem 7.1: c = [2.2480973749137, 2.2480973749137] (printed 2.24809737), pair lag = three-cycle lag = [0.48360506028137, 0.48360506028137] (interval; three-cycle root check 40 digits)
+PASS c equals (1 + 2v)/(1 - v) at the three-good myopic optimum v = [0.2938014986, 0.2938014986] of Theorem 6.1 (interval)
+     table of Section 7.1, rows n = 3 and 9 (ratio c, H = pi/(2(1+c))), enclosures:
+       n = 3: fast 1.58760299718 slow 0.706198501408 equal 0.604599788078 optimal 0.684800462359 gain 13.265084749
+PASS table of Section 7.1, row n = 3: all five printed entries 1.587603 .706199 .60459979 .68480046 13.265085 are correct roundings (interval)
+       n = 9: fast 1.97430563294 slow 0.878211795882 equal 0.510300134671 optimal 0.550670194307 gain 7.91104232448
+PASS table of Section 7.1, row n = 9: all five printed entries 1.974306 .878212 .51030013 .55067019 7.911042 are correct roundings (interval)
+     split constants (40 digits): H_k = min_a f_(k+1)(a), a_k the minimizer, f_3(R_k) = H_k
+       k =  2: H_k = 0.46744636829928988375  a_k = 3.09678886064  R_k = 3.0
+       k =  3: H_k = 0.38030168094145225239  a_k = 4.0  R_k = 3.0
+       k =  4: H_k = 0.49994012011787076338  a_k = 2.01101710777  R_k = 1.916030026193
+       k =  5: H_k = 0.49752270576487255806  a_k = 1.99229406141  R_k = 1.957148529825
+       k =  6: H_k = 0.49605052375999716907  a_k = 1.99084390491  R_k = 1.983262424338
+       k =  7: H_k = 0.49522896897084706727  a_k = 1.99362684493  R_k = 1.998215612213
+       k =  8: H_k = 0.49480047710411006614  a_k = 1.99707940419  R_k = 2.006127654343
+       k =  9: H_k = 0.4946063640125550405  a_k = 2.00020050957  R_k = 2.009738055787
+       k = 10: H_k = 0.49455280777273484259  a_k = 2.00276703404  R_k = 2.010737074927
+       k = 11: H_k = 0.49458391154747064792  a_k = 2.0047954024  R_k = 2.010156722804
+       k = 12: H_k = 0.49466577478767511619  a_k = 2.00636650989  R_k = 2.008631299594
+       k = 13: H_k = 0.49477746220931099456  a_k = 2.00756812911  R_k = 2.006554861306
+       k = 14: H_k = 0.49490584833359278825  a_k = 2.00847747346  R_k = 2.00417466551
+       k = 15: H_k = 0.49504261485958529102  a_k = 2.00915764555  R_k = 2.001646930903
+PASS Theorem B.1 constants for k = 9: .49460636401255504, 2.00020051, 2.009738056 within the stated errors
+PASS Theorem B.1 constants for k = 10: .49455280777273484, 2.00276703, 2.010737075 within the stated errors
+PASS Theorem 7.1 table: R_9 ~ 2.00973806 and R_10 ~ 2.01073707
+PASS k = 2, 3: the minimum over a in [1.2, 4] sits at the right end (no interior split optimum)
+PASS H_k is smallest at k = 10 among k = 4..15
+PASS at ratio c the split cycles k = 4..8 and the full four-cycle do not bind (H_k > pi/(2(1+c)))
+     table of Section 7.1, rows n = 10, 11, 50, 89 (40 digits; smallest distance to a rounding boundary shown):
+       n = 10: fast 1.82541859362 slow 0.908286822932 equal 0.508320369232 optimal 0.54454865085 gain 7.12705683496
+PASS table of Section 7.1, row n = 10: printed 1.825419 .908287 .50832037 .54454865 7.127057 agree (smallest margin 4.15e-9)
+       n = 11: fast 1.8415279334 slow 0.91584720666 equal 0.506862492831 optimal 0.539994885802 gain 6.53676163457
+PASS table of Section 7.1, row n = 11: printed 1.841528 .915847 .50686249 .53999489 6.536762 agree (smallest margin 8.02e-10)
+       n = 50: fast 1.97089592332 slow 0.980185797483 equal 0.500329138402 optimal 0.504550064939 gain 0.843629965466
+PASS table of Section 7.1, row n = 50: printed 1.970896 .980186 .50032914 .50455006 .843630 agree (smallest margin 6.08e-11)
+       n = 89: fast 1.98815836292 slow 0.988770927694 equal 0.500103848833 optimal 0.500169244383 gain 0.0130763940213
+PASS table of Section 7.1, row n = 89: printed 1.988158 .988771 .50010385 .50016924 .013076 agree (smallest margin 6.17e-10)
+PASS Section 1: the optimal ratio is 2.011 at 89 goods (R_10 = 2.010737075)
+PASS Section 7.1: home share 1 - a_9/R_9 = 0.474567 % (printed about .475%)
+PASS ratio 2.007, n = 10: split witness lag H_9 = 0.494606364 < 0.4946065414 = min over full-spending cycles through the fast good (and < 0.5103 for slow-only cycles)
+PASS ratio 2.007, n = 11: split witness lag H_10 = 0.4945528078 < 0.494552868 = min over full-spending cycles through the fast good (and < 0.50832 for slow-only cycles)
+PASS n = 3: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 4: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 5: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 6: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 7: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 8: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 9: best ratio over the witness family on a grid of step .0025 is 2.2475 (expected 2.2481; test)
+PASS n = 10: best ratio over the witness family on a grid of step .0025 is 2.01 (expected 2.00974; test)
+PASS n = 11: best ratio over the witness family on a grid of step .0025 is 2.0125 (expected 2.01074; test)
+PASS n = 12: best ratio over the witness family on a grid of step .0025 is 2.0125 (expected 2.01074; test)
+RESULT: PASS

@@ -1,0 +1,40 @@
+1. Certificate for .855 <= b <= 1.003 (n >= 12)
+PASS the terminal intervals cover [.855, 1.003]; on each the eleven-cycle at (1 + l, 1 + (E - u)/88 rounded down, 1, ..., 1) has a certified mode of lag < L
+PASS 10 terminal intervals (the text: ten)
+2. The seven score rows
+PASS 3.141592653589793238 < pi < 3.141592653589793239
+PASS f_d'' = (2y - 4)/(1 + y)^4 - 2d/(1 + y)^3 (exact): negative for 0 <= y <= .855 < 2 and d > 0, so f_d is concave
+PASS 1.855 L < 1 (each modulus |1 - l/g_i| increases in m beyond theta/L)
+     N   [l, u]              p   phase slack 1     phase slack 2     vertices  min score slack
+     22  [0.0     , 0.855   ]  11  0.0000008941  0.0000001001     42     0.05008340
+PASS row N = 22, [0.0, 0.855], p = 11: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 22, [0.0, 0.855], p = 11: score criterion (19) on all 42 vertices, minimum slack 0.05008340 > .00003
+PASS row N = 22: p = 11 <= 12 (smallest n of the range), u <= .855
+     69  [0.0     , 0.4275  ]  23  0.0000000748  0.0000000634    201     0.00657791
+PASS row N = 69, [0.0, 0.4275], p = 23: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 69, [0.0, 0.4275], p = 23: score criterion (19) on all 201 vertices, minimum slack 0.00657791 > .00003
+PASS row N = 69: p = 23 <= 23 (smallest n of the range), u <= .855
+     69  [0.4275  , 0.855   ]  12  0.0000007160  0.0000000935    203     0.00354929
+PASS row N = 69, [0.4275, 0.855], p = 12: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 69, [0.4275, 0.855], p = 12: score criterion (19) on all 203 vertices, minimum slack 0.00354929 > .00003
+PASS row N = 69: p = 12 <= 23 (smallest n of the range), u <= .855
+     89  [0.0     , 0.106875]  70  0.0000004711  0.0000000584    800     0.00003955
+PASS row N = 89, [0.0, 0.106875], p = 70: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 89, [0.0, 0.106875], p = 70: score criterion (19) on all 800 vertices, minimum slack 0.00003955 > .00003
+PASS row N = 89: p = 70 <= 70 (smallest n of the range), u <= .855
+     89  [0.106875, 0.21375 ]  30  0.0000006629  0.0000000838   1065     0.00080565
+PASS row N = 89, [0.106875, 0.21375], p = 30: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 89, [0.106875, 0.21375], p = 30: score criterion (19) on all 1065 vertices, minimum slack 0.00080565 > .00003
+PASS row N = 89: p = 30 <= 70 (smallest n of the range), u <= .855
+     89  [0.21375 , 0.4275  ]  17  0.0000003360  0.0000001227    516     0.00420102
+PASS row N = 89, [0.21375, 0.4275], p = 17: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 89, [0.21375, 0.4275], p = 17: score criterion (19) on all 516 vertices, minimum slack 0.00420102 > .00003
+PASS row N = 89: p = 17 <= 70 (smallest n of the range), u <= .855
+     89  [0.4275  , 0.855   ]  13  0.0000009716  0.0000001074    263     0.00019943
+PASS row N = 89, [0.4275, 0.855], p = 13: phase criterion (18) holds (0 < t < alpha < 1, t^2 < L, both inequalities)
+PASS row N = 89, [0.4275, 0.855], p = 13: score criterion (19) on all 263 vertices, minimum slack 0.00019943 > .00003
+PASS row N = 89: p = 13 <= 70 (smallest n of the range), u <= .855
+PASS N = 22: the rows cover 0 <= y_1 <= .855
+PASS N = 69: the rows cover 0 <= y_1 <= .855
+PASS N = 89: the rows cover 0 <= y_1 <= .855
+RESULT: PASS

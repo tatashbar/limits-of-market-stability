@@ -1,0 +1,42 @@
+1. Constants
+PASS H/D = 2.2480973748 < r_0 < 2.249 (r_0 = c in [2.2480973749136737428, 2.2480973749136737428])
+PASS C/D = .4836050602 < H_0 = pi/(2(1 + r_0)) in [0.48360506028137300965, 0.48360506028137300965]
+PASS r_0 - 1 < 1.249: if 1249(B - a_1) <= 10B then u = (r_0 - 1)(1 - t_1) <= .01
+PASS g_i = [D + floor((H - D) a_i/B)]/D <= 1 + (r_0 - 1) a_i/B <= x_i since (H - D)/D < r_0 - 1
+2. Near the candidate
+PASS s^2 = 4P - T^2 = 4bd - (a - b - d)^2 (exact)
+PASS three-cycle: (a-l)(b-l)(d-l) - abd = -l(l^2 - T l + P); modes (T +- i s)/2, |l| = sqrt P, lag F = theta/sqrt P
+PASS dF/dx_i = (1 - K(T - x_i))/(s sqrt P), K = (T + theta s)/(2P) (sympy simplification to 0, and 60-digit values)
+PASS 4.238 < T < 4.249: T = r_0 + 2 - u + beta + gamma lies in [r_0 + 2 - u, r_0 + 2]
+PASS theta = pi/2 - atan(s/T) <= pi/2 - (y - y^3/3) < 1.14 at y = 1.98/4.249
+PASS .60(8.04 - 3.238) = 2.8812 < 3
+PASS x_2 + x_3 - 2 >= 2u/(n - 1) >= u/4 for 4 <= n <= 9 (the u excess sits on n - 1 ordered goods)
+PASS 5.476 < P < 5.54 (boxes give ('5.47619', '5.51316'))
+PASS 1.98 < s <= 2.01 (boxes give ('1.98455', '1.99842'))
+PASS theta < 1.14 (boxes give ('1.13109', '1.13376'))
+PASS .37 < K < .60 (boxes give ('0.590121', '0.59262'))
+PASS K(T - b) = K(a + d) > 1 (boxes give ('1.91121', '1.92032'))
+PASS K[4(T - a) - (T - b)] = K[4(b + d) - (a + d)] < 3 (boxes give ('2.80887', '2.84035')); 3520 boxes
+     hence along the segment dF <= u{K(T - a) - 1 + [1 - K(T - b)]/4}/(s sqrt P) < 0: the three-cycle gives a strict bound
+PASS test (floating point): derivative formula by central differences (max error 2.1e-10)
+3. The finite rational cover, n = 4..9
+     n   terminal  inconsistent  candidate  witness   | printed            | witnesses by cycle length
+     4         31             5          1       25   | (31, 5, 1, 25)     | 3:23 4:2
+PASS n = 4: the cover closes, every terminal box decided by an exact test
+PASS n = 4: counts (31, 5, 1, 25) equal the printed (31, 5, 1, 25)
+     5         67             9          2       56   | (67, 9, 2, 56)     | 3:52 4:3 5:1
+PASS n = 5: the cover closes, every terminal box decided by an exact test
+PASS n = 5: counts (67, 9, 2, 56) equal the printed (67, 9, 2, 56)
+     6         91             9          1       81   | (91, 9, 1, 81)     | 3:72 4:6 5:3
+PASS n = 6: the cover closes, every terminal box decided by an exact test
+PASS n = 6: counts (91, 9, 1, 81) equal the printed (91, 9, 1, 81)
+     7        119             9          2      108   | (119, 9, 2, 108)   | 3:92 4:15 5:1
+PASS n = 7: the cover closes, every terminal box decided by an exact test
+PASS n = 7: counts (119, 9, 2, 108) equal the printed (119, 9, 2, 108)
+     8        174             9          2      163   | (174, 9, 2, 163)   | 3:139 4:16 5:8
+PASS n = 8: the cover closes, every terminal box decided by an exact test
+PASS n = 8: counts (174, 9, 2, 163) equal the printed (174, 9, 2, 163)
+     9        334             9          2      323   | (334, 9, 2, 323)   | 3:265 4:15 5:21 6:12 7:10
+PASS n = 9: the cover closes, every terminal box decided by an exact test
+PASS n = 9: counts (334, 9, 2, 323) equal the printed (334, 9, 2, 323)
+RESULT: PASS

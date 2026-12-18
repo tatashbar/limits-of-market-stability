@@ -1,0 +1,14 @@
+PASS ties q_k enclosed for k = 72..300, all in (0, 1/21), strictly decreasing in k
+PASS C_{k+1} > C_k for k = 72..299
+     q_72 = [0.047538871169820538597, 0.047538871169822538597], a_72 = [0.049911612905618698045, 0.049911612905620902674], C_72 = [0.49984390174247048301, 0.49984390174247049675]
+     largest width of a B_k enclosure: 6.06e-10
+PASS k = 72..90: every B_k lies strictly inside the printed band (16.01426, 16.54885); hull of the enclosures [16.0143066, 16.5484246] (smallest at k = 90, largest at k = 72)
+PASS k = 91..187: every B_k lies strictly inside the printed band (15.00046, 15.99159); hull of the enclosures [15.0004654, 15.991546] (smallest at k = 187, largest at k = 91)
+PASS k = 188..299: every B_k lies strictly inside the printed band (14.67501, 14.99576); hull of the enclosures [14.6750135, 14.995752] (smallest at k = 299, largest at k = 188)
+     B_90 = [16.0143066051, 16.0143066054]
+     B_187 = [15.0004653608, 15.0004653608]
+PASS the two closest comparisons: B_90 > 16 (decides n = 106/107) and B_187 > 15 (decides n = 202/203)
+PASS no enclosure contains an integer, so the integer threshold floor(B_k) is determined for every k
+PASS n = 90 (lengths 74, 75): a_k = [0.0484419594773, 0.0484419594773], fast speed [1.04787795, 1.04787795], other speeds [0.999462046, 0.999462046], optimal lag [0.500121191735, 0.500121191735]; printed 1.047878, 0.999462, 0.50012119
+PASS n = 203 (lengths 189, 190): a_k = [0.0179859267551, 0.0179859267551], fast speed [1.01789574, 1.01789574], other speeds [0.999911407, 0.999911407], optimal lag [0.500021401699, 0.500021401699]; printed 1.017896, 0.999911, 0.50002140
+RESULT: PASS

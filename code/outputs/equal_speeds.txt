@@ -1,0 +1,26 @@
+PASS Theorem 9.1: delta_c^3 + 12 delta_c = 16 has its root in (1.192143275, 1.192143285), printed 1.19214328 (exact)
+     (pi/10, 0.85): t in [0.6184046569, 0.6184046569], arctan t in [0.5538425324, 0.5538425324], theta t^2 G in [-0.0081080541, -0.0081080541]
+PASS completion table row (pi/10, 0.85): t in (0.61840, 0.61841), arctan t in (0.55383, 0.55386), theta t^2 G < -0.008 (interval)
+     (pi/13, 1): t in [0.4383626281, 0.4383626281], arctan t in [0.4131342541, 0.4131342541], theta t^2 G in [-0.0010541052, -0.0010541052]
+PASS completion table row (pi/13, 1): t in (0.43836, 0.43837), arctan t in (0.41312, 0.41315), theta t^2 G < -0.0009 (interval)
+PASS completion table row (pi/10, 0.85) by the printed recipe: t in (0.6184046, 0.6184047), arctan t in (0.5538425, 0.5538425), theta t^2 G < -0.008108 (exact rationals)
+PASS completion table row (pi/13, 1) by the printed recipe: t in (0.4383626, 0.4383626), arctan t in (0.4131342, 0.4131343), theta t^2 G < -0.001054 (exact rationals)
+PASS completion: cos^2(2pi/13)/cos(pi/13) = [0.80749676, 0.80749676] < .81 and pi/10 > .3 (interval)
+PASS Section 9.1: Im(conj(z') z'') = q^2 x^4 + (6q^2 - 3q + 1) x^2 + 2 - 2q (symbolic)
+PASS Section 9.1: 6 - 3/q + 1/q^2 - 4 = (q-1)(2q-1)/q^2 >= 0 for q > 1, and with q^2 x^2 >= 3(q-1) the numerator is >= 4 q^2 x^2 + 2 - 2q >= 10(q - 1) > 0 (symbolic)
+PASS Section 9.1: the two forms of G agree (symbolic)
+PASS Section 9.1: d/dt [t int (1-u^2)/(1+t^2u^2) du] = 2(t - arctan t)/t^3 (symbolic)
+PASS Section 9.1: nonzero modes of I - A have |lambda - 1| <= 1 and theta >= pi/n (test, 3000 random)
+PASS Section 9.1: z = (-q x^2 - i x) e^{ix} lies on {H_delta = h} with theta = x - arctan(qx) (test, 300 random)
+PASS Section 9.1: {H_delta > h} is convex (test, 4000 random midpoints)
+PASS Section 9.1: sign f_delta' = sign G; G increasing in theta and in delta; limit delta^2/12 + 1 - 4/(3 delta) at theta -> 0 (grid of 400 angles, 8 discounts)
+PASS Theorem 9.1: for delta >= delta_c the minimizer over F_n is pi/n (n = 2..14, delta = delta_c, 2, 10)
+PASS Section 9.1: at n = 7 the limit (theta + pi/2)/sqrt(2 sin theta) is smaller at 2pi/7 than at every pi/k, k = 2..7
+PASS Section 9.1: 2 tan(theta) - theta - pi/2 changes sign between pi/4 and pi/3 (closest first harmonics)
+PASS Section 9.1: at delta = .001, n = 7, the minimizer over F_7 is the higher harmonic 2pi/7
+PASS Section 9.1: sqrt(delta) f_delta(theta) -> (theta + pi/2)/sqrt(2 sin theta) (delta = 1e-8, theta = 1)
+PASS Section 9.2: J = a beta/(delta t) = max over b of the support expression, attained at b = beta (test, 300 random)
+PASS Theorem 9.1: random modes of the hull never have a mean-age radius below U_{n,delta} (test, 240 random, 1 mixed)
+PASS Theorem 9.1 completion: mixed modes in the disk m <= 2 sin theta, theta >= pi/n never go below U_{n,delta} (test, 120 random, 20 mixed)
+PASS Theorem 9.1: the circle mode pi/7 at delta = 2 is pure, F = f_delta(pi/7)
+RESULT: PASS

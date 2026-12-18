@@ -1,0 +1,21 @@
+PASS Section 8.1: G^2 - delta G = delta D(I-A), G has nonnegative off-diagonals, l^T G = 0, stable tangent spectrum (test, 300 random economies)
+PASS Section 8.1: boundary escape - with g_1 b_1 = -97/100 < 0 held for half a lag, the quote 28809/400000 reaches zero (exact)
+PASS Theorem 8.1 proof: x - (a/sin a) sin x >= (1 - a cot a) sin(x - a) on [0, 40], 1 - a cot a >= 0 (a = pi/n, n = 2..29; grid)
+PASS Theorem 8.1 proof: Re<v, Lv> >= ||Lv||^2/2 and |arg<v, Lv>| <= pi/2 - pi/n (test, 3000 random)
+PASS Theorem 8.1: the n-cycle mode 1 - e^(2 pi i/n) gives pi/(2n sin(pi/n)) (n = 2..39)
+PASS Theorem 8.1: no imaginary root below the bound in 400 random economies with different age laws (smallest singular value seen 5.18e-04; test)
+PASS Section 8.3: restoring eigenvalue 1 - 2b; forward right half-plane count 1 below b = 1/2, 2 above
+PASS Section 8.4: S = (1-b)I + bC has the mode .01 - i 33 sqrt3/100 on the zero-sum plane (b = 33/50)
+PASS Section 8.4: S is invertible and doubly stochastic
+PASS Section 8.4: .9563 < a beta/omega = [0.956355232913, 0.956355232913] < .9564 < .9592 < H_1 = [0.959237117568, 0.959237117568] < .9593, 0 < a < 1 (interval)
+PASS Section 10: the common mean .957796175240 is the midpoint [0.95779617524032, 0.95779617524032] of the two values (interval)
+PASS Section 8.5: m = 1/4 < 2 sin(pi/20), so rho = |1 - lambda| = 0.9921102597 < 1
+PASS Section 8.5: power sums of (1, mu/c, conj, rho/c, rho/c) are >= 1 for k = 1..399, c = (rho + 1)/2 (test)
+PASS Section 8.5: w/delta = 1 and gamma = pi/20 + pi/4 = 3 pi/10 (exact: delta sqrt2 = m)
+PASS Section 8.5: real mode 0.00788974 has t = 0.0445868 < 5/2 and lag 204.944 > pair lag 5.33146
+PASS Section 8.5: real mode 1.0 has t = 2.27572 < 5/2 and lag 6.78003 > pair lag 5.33146
+PASS Section 8.5: (pi/2 + arctan(5/2))/(5/2) > 3 pi/10 (interval)
+PASS Section 8.5: 1 + g + (2g - 1) cos g - 3 sin g = [0.0355907, 0.0355907] > 0 at g = 3pi/10 (interval)
+PASS Section 8.5: g > .942, 2g - 1 > .884, cos g > .587, sin g < .810 (interval) and 1 + .942 + .884 x .587 - 3 x .810 = 7727/250000 > 0 (exact)
+PASS Section 8.5: sqrt2 (1 - cos g) E'(1) = 1 + g + (2g - 1) cos g - 3 sin g (15 values, 30 digits)
+RESULT: PASS

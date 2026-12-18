@@ -1,0 +1,13 @@
+k = 9: h-box 0.49460636401255504050043823325185582 .. 0.49460636401255504050043823325264468
+PASS k = 9: the t-box of t_k lies in the switch box [0.3221 -+ .0005]
+PASS k = 9: d2G_k/dt2 < 0 on the switch box for every h in the h-box (1 cell(s); printed 1)
+PASS 1.571 > pi/2: the range contains [0.314, pi/2)
+PASS k = 9: G_j < 1 for 3 <= j <= 24 on [0.314, 1.571] except G_k on the switch box (516 accepted cells; printed 516)
+     with the tangency certificate: G_k(., H_k) < 1 on the switch box except at t_k, so item 1 holds for k = 9
+k = 10: h-box 0.49455280777273484258851995450166431 .. 0.49455280777273484258851995450245317
+PASS k = 10: the t-box of t_k lies in the switch box [0.29217 -+ .0005]
+PASS k = 10: d2G_k/dt2 < 0 on the switch box for every h in the h-box (1 cell(s); printed 1)
+PASS 1.571 > pi/2: the range contains [0.1, pi/2)
+PASS k = 10: G_j < 1 for 3 <= j <= 24 on [0.1, 1.571] except G_k on the switch box (1009 accepted cells; printed 1009)
+     with the tangency certificate: G_k(., H_k) < 1 on the switch box except at t_k, so item 1 holds for k = 10
+RESULT: PASS

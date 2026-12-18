@@ -1,0 +1,20 @@
+PASS a_k < 2.007 < R_k for k = 9, 10 (so 2.007 is inside the range of Theorem B.1 and is neither endpoint)
+Certified minimum lag per cycle length L (r = 2.007, speeds (r, 1, ..., 1)):
+     L =  2: lag in [0.5223798891901884333992, 0.5223798891901884333992]  (0 nonreal pairs, 1 positive real roots, and 0)
+     L =  3: lag in [0.4947534944638300863465, 0.4947534944638300863465]  (1 nonreal pairs, 0 positive real roots, and 0)
+     L =  4: lag in [0.5024648264634951339397, 0.5024648264634951339397]  (1 nonreal pairs, 1 positive real roots, and 0)
+     L =  5: lag in [0.4999403356746943853635, 0.4999403356746943853635]  (2 nonreal pairs, 0 positive real roots, and 0)
+     L =  6: lag in [0.4975246583464517711295, 0.4975246583464517711295]  (2 nonreal pairs, 1 positive real roots, and 0)
+     L =  7: lag in [0.4960522841839599009093, 0.4960522841839599009093]  (3 nonreal pairs, 0 positive real roots, and 0)
+     L =  8: lag in [0.4952299301473505410325, 0.4952299301473505410325]  (3 nonreal pairs, 1 positive real roots, and 0)
+     L =  9: lag in [0.4948009172532810995922, 0.4948009172532810995922]  (4 nonreal pairs, 0 positive real roots, and 0)
+     L = 10: lag in [0.4946065413619084886505, 0.4946065413619084886505]  (4 nonreal pairs, 1 positive real roots, and 0)
+     L = 11: lag in [0.4945528680448485802932, 0.4945528680448485802932]  (5 nonreal pairs, 0 positive real roots, and 0)
+PASS n = 10: min over full-spending cycles through the fast good (L <= 10) is in [0.494606541361908, 0.494606541361908] > H_9; gap in [1.773e-7, 1.773e-7]
+PASS n = 10: cycles of unit-speed goods have lag >= 1/2 > H_9
+PASS n = 11: min over full-spending cycles through the fast good (L <= 11) is in [0.494552868044849, 0.494552868044849] > H_10; gap in [6.027e-8, 6.027e-8]
+PASS n = 11: cycles of unit-speed goods have lag >= 1/2 > H_10
+Computed (floating point, double precision): minimum lag for L = 2..200
+PASS computed: the double-precision values agree with the certified ones for L <= 11 (max difference 6.7e-16); every L in 12..200 has a larger minimum lag than L = 11 (smallest at L = 12: 0.494583926124846; at L = 200: 0.499393946269070); so for n >= 11 the gap equals the value at n = 11
+     gaps over H_k: n = 10: 1.77e-7; n >= 11: 6.03e-8 (slow time units)
+RESULT: PASS

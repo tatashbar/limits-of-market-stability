@@ -1,0 +1,13 @@
+     truncation bounds: t-sum [2.4e-28, 2.4e-28], P [3.38e-32, 3.38e-32], D_1 [1.31e-28, 1.31e-28]
+PASS geometric ratio u(M+1)/M < 1
+     single box y in [0, 1/301]: t in [3.283976, 3.332327] after 6 updates; q in [0.0, 0.0110709]
+PASS single box (the text's certificate): 3.28397 < t < 3.33233
+     single box: P in [-0.0055354, 0.0027325], D_1 in [-1.3143e-28, 0.014348] (text: -.00554 < P < .00274, -.00001 < D_1 < .01435), D in [0.48893, 0.50005]
+PASS single box (the text's certificate): B_k in [14.04709348, 14.79029096] for every k >= 300, inside the printed band (14.04709, 14.79030)
+PASS D > 0 on every box (the ratio of integrals is a weighted average of N/D)
+     t over all pieces in [3.289852, 3.331884]
+PASS every k >= 300: B_k in [14.15915, 14.69787], inside the printed band (14.04709, 14.79030)
+PASS every k >= 300: 14 < B_k < 15, so the integer threshold is 14
+PASS test: B_k from the ties at k = 300, 301, 400, 700, 1500, 5000, 10^4, 2x10^4, 10^5 = 14.673238, 14.671475, 14.541638, 14.375572, 14.259575, 14.189368, 14.174406, 14.166936, 14.160965 lies in the band (1 + 4 pi^2/3 = 14.159473)
+PASS (32): for every n = 90..5000 the switch values are unimodal in k with the maximum at k = n - 16 (90..106), n - 15 (107..202), n - 14 (from 203); for every n >= 203 the same follows in general: n - k >= 17 > floor(B_k) for k <= n - 17, n - (n-16) = 16 > 15 >= floor(B_{n-16}) and n - (n-15) = 15 > 14 = floor(B_{n-15}) (n - 15 >= 188), n - k <= 14 <= floor(B_k) for k >= n - 14
+RESULT: PASS

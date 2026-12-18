@@ -1,0 +1,31 @@
+     discount | p | 4s* | l of Theorem E.1 | best crossing index at n = 100, 300, 1000, 3000, 10000, 30000, 100000
+     delta_c  delta = 1.192143276  p = 4  4s* = -  l = 0 : 0, 0, 0, 0, 0, 0, 0
+PASS delta_c: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 0 at n = 10^5 (from n = 100 on in this grid)
+     1.25     delta = 1.25  p = 2  4s* = 6.4218226  l = 6 : 7, 6, 6, 6, 6, 6, 6
+PASS 1.25: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 6 at n = 10^5 (from n = 300 on in this grid)
+     1.5      delta = 1.5  p = 2  4s* = 20.957678  l = 20 : 28, 22, 21, 21, 20, 20, 20
+PASS 1.5: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 20 at n = 10^5 (from n = 10000 on in this grid)
+     2        delta = 2.0  p = 2  4s* = 26.318945  l = 26 : 47, 28, 26, 26, 26, 26, 26
+PASS 2: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 26 at n = 10^5 (from n = 1000 on in this grid)
+     3        delta = 3.0  p = 2  4s* = 22.90723  l = 22 : 32, 24, 23, 23, 22, 22, 22
+PASS 3: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 22 at n = 10^5 (from n = 10000 on in this grid)
+     10       delta = 10.0  p = 2  4s* = 14.528058  l = 14 : 17, 15, 14, 14, 14, 14, 14
+PASS 10: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 14 at n = 10^5 (from n = 1000 on in this grid)
+     4s*=1    delta = 1.200207114  p = 2  4s* = 1.0  l = 0 : 1, 1, 1, 1, 1, 1, 0
+PASS 4s*=1: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 0 at n = 10^5 (from n = 100000 on in this grid)
+     4s*=2    delta = 1.208580441  p = 2  4s* = 2.0  l = 2 : 2, 2, 2, 2, 2, 2, 2
+PASS 4s*=2: every crossing j = 0..l+6 lies on the lower envelope of the one-fast design; the best index is l = 2 at n = 10^5 (from n = 100 on in this grid)
+     delta = 1.5, n = 1500: (V_20 - V_21) n^4 = -0.61607837
+     delta = 1.5, n = 6000: (V_20 - V_21) n^4 = -0.061567248
+     delta = 1.5, n = 24000: (V_20 - V_21) n^4 = 0.068318132
+     delta = 1.5, n = 100000: (V_20 - V_21) n^4 = 0.10069116
+     delta = 1.5, n = 400000: (V_20 - V_21) n^4 = 0.10832734
+PASS delta = 1.5: V_21 > V_20 at n = 1500 and 6000, V_20 > V_21 at n = 24000
+PASS delta = 1.5: fit (V_20 - V_21) n^4 = 0.11087009 + -1016.835/n + -105790.0/n^2; c4 within 0.5% of (s*/2)(21 - 4s*) = 0.1108701; first-order onset estimate -c5/c4 = 9171.41
+PASS (38) at delta = 2, j = 0: residual x n^5 = 4867.8252, 4877.8854, 4882.9283, 4885.4529 at n = 2000..16000 settles (changes shrink by >= 1.6)
+PASS (38) at delta = 2, j = 3: residual x n^5 = 3751.8946, 3759.1275, 3762.754, 3764.5698 at n = 2000..16000 settles (changes shrink by >= 1.6)
+PASS (38) at delta = 2, j = 20: residual x n^5 = 38343.329, 38098.647, 37977.47, 37917.17 at n = 2000..16000 settles (changes shrink by >= 1.6)
+PASS (38) at delta = 1.5, j = 0: residual x n^5 = 2180.8599, 2184.3541, 2186.104, 2186.9796 at n = 2000..16000 settles (changes shrink by >= 1.6)
+PASS (38) at delta = 1.5, j = 3: residual x n^5 = 1861.4706, 1863.1948, 1864.0587, 1864.491 at n = 2000..16000 settles (changes shrink by >= 1.6)
+PASS (38) at delta = 1.5, j = 20: residual x n^5 = 30271.433, 30061.644, 29957.79, 29906.121 at n = 2000..16000 settles (changes shrink by >= 1.6)
+RESULT: PASS

@@ -1,0 +1,38 @@
+     n = 90: binding lengths (74, 75) at r = 1.0484419594, normalized lag 0.500121191735
+     n = 106: binding lengths (90, 91) at r = 1.0392060013, normalized lag 0.500084623927
+     n = 107: binding lengths (92, 93) at r = 1.0382933365, normalized lag 0.500082916134
+     n = 202: binding lengths (187, 188) at r = 1.0181847692, normalized lag 0.500021622199
+     n = 203: binding lengths (189, 190) at r = 1.0179859241, normalized lag 0.500021401699
+     n = 215: binding lengths (201, 202) at r = 1.0168785906, normalized lag 0.500018999554
+PASS Theorem 7.1 table: binding lengths are (n-16, n-15) for 90..106, (n-15, n-14) for 107..202 and (n-14, n-13) for 203..215, at every n (mismatches: [])
+PASS the tie ratios lie in (1, 1.05) for n = 90..215
+PASS the normalized envelope on a grid of 300 ratios never exceeds the tie value (n = 90, 106, 107, 150, 202, 203, 215; test)
+     H_10 = 0.49455280777273484259, R_10 = 2.01073707493 (recomputed as in part 1)
+     n = 88: split design 0.500233067526, near-symmetric design 0.500127401917
+PASS n = 88: the better design is the split one
+     n = 89: split design 0.500169244383, near-symmetric design 0.500124237871
+PASS n = 89: the better design is the split one
+     n = 90: split design 0.500106839532, near-symmetric design 0.500121191735
+PASS n = 90: the better design is the near-symmetric one
+     n = 91: split design 0.500045806216, near-symmetric design 0.500118257642
+PASS n = 91: the better design is the near-symmetric one
+PASS Section 7.1: the earlier design would give 0.5001068395 at ninety goods (printed about .500107)
+     n = 90: tie (74, 75) at r = 1.04844195947734; fast 1.04787794547 slow 0.999462045557 equal 0.500101553576 optimal 0.500121191735 gain 0.00392683415657
+PASS table of Section 7.1, row n = 90: printed 1.047878 .999462 .50010155 .50012119 .003927 agree (smallest margin 1.42e-9)
+PASS Sections 1 and 7.1: ratio 1.048442 ~ 1.048 and guarantee .50012119 at ninety goods
+PASS the binding roots satisfy 0 < |lambda| < .65, as required in (14)
+     n = 203: tie (189, 190) at r = 1.01798592675514; fast 1.01789574056 slow 0.999911407225 equal 0.50001995899 optimal 0.500021401699 gain 0.000288530357494
+PASS table of Section 7.1, row n = 203: printed 1.017896 .999911 .50001996 .50002140 .000289 agree (smallest margin 3.3e-9)
+PASS n = 90: a smaller effective fast speed never lowers the binding lags (test)
+PASS Corollary 7.2: 16 A_0^2 = pi^4/9 and s_0 = pi^2/3 (exact)
+     s_0 = 3.2898681337, coefficient 54 A_0 + 2 s_0^2 = 66.0596844791, pi^4/9 = 10.8232323371
+PASS n = 400: best tie on the envelope is (n-14, n-13); nearest other length in n-30..n is higher by 1.8724 x n^-4; s_n = 3.463708066 (two-term 3.455017345), n^3(R_n* - h_n) = 11.4131022
+PASS n = 800: best tie on the envelope is (n-14, n-13); nearest other length in n-30..n is higher by 1.7541 x n^-4; s_n = 3.374560362 (two-term 3.372442739), n^3(R_n* - h_n) = 11.10833858
+PASS n = 1600: best tie on the envelope is (n-14, n-13); nearest other length in n-30..n is higher by 1.6984 x n^-4; s_n = 3.331678215 (two-term 3.331155436), n^3(R_n* - h_n) = 10.96344982
+PASS n = 3200: best tie on the envelope is (n-14, n-13); nearest other length in n-30..n is higher by 1.6714 x n^-4; s_n = 3.310641667 (two-term 3.310511785), n^3(R_n* - h_n) = 10.89277153
+PASS n = 6400: best tie on the envelope is (n-14, n-13); nearest other length in n-30..n is higher by 1.6581 x n^-4; s_n = 3.300222329 (two-term 3.300189959), n^3(R_n* - h_n) = 10.85786129
+PASS Corollary 7.2: s_n - s_0 - (54 A_0 + 2 s_0^2)/n falls about 4x per doubling of n (O(n^-2)): 0.00869, 0.00212, 0.000523, 0.00013, 3.24e-5
+PASS Corollary 7.2: n^3 (R_n* - h_n) - pi^4/9 falls about 2x per doubling of n (O(1/n)): 0.59, 0.285, 0.14, 0.0695, 0.0346
+PASS Corollary 7.2 proof: L(x, q) = 1/2 - x q(1-q)/2 + A_0 x^2 + O((|x|+|q|)^4) at nine spot values (test)
+PASS Corollary 7.2 proof: L(x, 0) = pi x/(2 sin(pi x)) (j = 37, 40 digits)
+RESULT: PASS

@@ -1,0 +1,61 @@
+1. Induction cutoffs
+PASS n = 10: 9 + R_9 - (8 + c) H_0/H_9 in [0.9895844359, 0.9895844359] > .98958
+PASS n = 11: 10 + R_10 - (9 + R_9) H_9/H_10 in [0.9998067498, 0.9998067498] > .99980
+2. The corner (17)
+PASS n = 10: x_n >= (n - 1 - 1e-4) - (n - 2)(1.00015) = 0.9987 >= .9985
+PASS n = 11: x_n >= (n - 1 - 1e-4) - (n - 2)(1.00015) = 0.99855 >= .9985
+PASS n = 10: T in [4.00664, 4.01014], inside (4.006, 4.012)
+PASS n = 10: P in [5.01025, 5.02058], inside (5.008, 5.025)
+PASS n = 10: s in [1.99696, 2.00028], inside (1.996, 2.001)
+PASS n = 10: th in [1.10807, 1.10845], inside (1.10, 1.12)
+PASS n = 10: K in [0.620076, 0.620776], inside (0.61, 0.63)
+PASS n = 10: U1 in [0.239438, 0.240589], inside (0.218, 0.261)
+PASS n = 10: Uj in [0.866194, 0.867606], inside (0.83, 0.90)
+     n = 10: 1200 boxes cover the corner
+PASS n = 10: coefficient of w, U_1 - (U_2 + U_3)/(n - 1), lies in (0.018, .261) inside (0, .261)
+PASS n = 10: U_2 e_2 + U_3 e_3 >= (.83 - .90/(n - 2)) e_2 >= .71 e_2 (using e_3 >= -e_2/(n - 2))
+PASS n = 10: Delta_j <= (1 + 1/(n - 1))v, positive increments <= n v <= 11.2v, negative <= (n - 1)v <= 10.2v
+PASS n = 11: T in [4.00764, 4.01114], inside (4.006, 4.012)
+PASS n = 11: P in [5.01224, 5.02258], inside (5.008, 5.025)
+PASS n = 11: s in [1.99695, 2.00027], inside (1.996, 2.001)
+PASS n = 11: th in [1.10817, 1.10855], inside (1.10, 1.12)
+PASS n = 11: K in [0.619948, 0.620648], inside (0.61, 0.63)
+PASS n = 11: U1 in [0.239182, 0.240333], inside (0.218, 0.261)
+PASS n = 11: Uj in [0.866429, 0.86784], inside (0.83, 0.90)
+     n = 11: 1200 boxes cover the corner
+PASS n = 11: coefficient of w, U_1 - (U_2 + U_3)/(n - 1), lies in (0.038, .261) inside (0, .261)
+PASS n = 11: U_2 e_2 + U_3 e_3 >= (.83 - .90/(n - 2)) e_2 >= .71 e_2 (using e_3 >= -e_2/(n - 2))
+PASS n = 11: Delta_j <= (1 + 1/(n - 1))v, positive increments <= n v <= 11.2v, negative <= (n - 1)v <= 10.2v
+PASS w >= 0 or e_2 >= -w: total >= coef w + .71 e_2 > 0 unless all deviations vanish (coef < .261 < .71)
+3. Root continuation on the rectangle
+PASS .76 < |g_j - l| < 1.08 for slow rates: [0.939251, 1.07017]
+PASS |l| < .70: [0.560446, 0.689493]
+PASS .22 < theta = atan(Re l/Im l) < .41: [0.226799, 0.402655]
+PASS |g_j - g_l| <= .00165 < .0017
+PASS k = 9: |g_1 - l| > 1.77 with g_1 = a_k: [1.85073, 1.96106]
+PASS k = 9: |1/Y_j - 1| <= |g_j - 1| + g_j[1.08/(k 1.77) + .0017/.76] = 0.071544 < .073
+PASS k = 10: |g_1 - l| > 1.77 with g_1 = a_k: [1.85319, 1.96348]
+PASS k = 10: |1/Y_j - 1| <= |g_j - 1| + g_j[1.08/(k 1.77) + .0017/.76] = 0.064763 < .073
+PASS |Y_j - 1| <= .073/(1 - .073) < .08, so |Y_j| < 1.08
+PASS root movement <= |l| |Y_j|/k * (total variation 21.4 v) <= .70(1.08)(21.4e-4)/9 = 1.798e-04 < .0002
+PASS k = 9: the root l_k is within .0001 of (0.20616, 0.61774), and that point is .0003 inside the rectangle
+PASS k = 10: the root l_k is within .0001 of (0.17016, 0.56574), and that point is .0003 inside the rectangle
+PASS B_j = Im Y_j + theta Re Y_j > -.08 + .22(.92) > .12
+PASS |Y_i - Y_j| = |Y_j| |g_i - g_j| |g_i + g_j - l| / (g_i |g_i - l|) < .0066: [0.00307621, 0.00372639]
+PASS |B_i - B_j| <= sqrt(1 + theta^2) |Y_i - Y_j| < .0066 sqrt(1 + .41^2) < .008
+PASS sum B_j Delta_j >= B_min v - .008 (negative total) >= (.12 - .008(10.2)) v > 0
+PASS 1/Y_j = g_j[1 + (g_j - l)/(k(g_1 - l)) + (1/k) sum_{l>=2} (g_j - g_l)/(g_l - l)] and Y_i - Y_j = Y_j (g_j - g_i)(g_i + g_j - l)/(g_i (g_i - l)) (exact, sympy, k = 4)
+PASS F = prod(g - l) - prod g: F_l = -prod(g - l) S, F_gj = prod(g - l)/(g_j - l) - prod g/g_j, so on F = 0 dl/dg_j = -F_gj/F_l = l/(g_j (g_j - l) S) = l Y_j/k (exact, sympy)
+PASS test (floating point): dl/dg_j = l Y_j/k by central differences (max error 7.0e-09)
+4. Inputs of the certificates
+PASS k = 9: C/D = 0.4946063640 < H_k (margin 1.26e-11)
+PASS k = 9: |1e10 R_k - 20097380560| = [2.12751, 2.12751] < 10
+PASS k = 9: a_k < R_k - 1e-4 <= x_1 in the corner
+PASS k = 10: C/D = 0.4945528077 < H_k (margin 7.27e-11)
+PASS k = 10: |1e10 R_k - 20107370750| = [0.730017, 0.730017] < 10
+PASS k = 10: a_k < R_k - 1e-4 <= x_1 in the corner
+PASS a_10 < 2.003: [2.00276703404, 2.00276703404]
+PASS E = 1.010737 < R_10 - 1 = [1.01073707493, 1.01073707493]
+PASS L = .4945528 < H_10 = [0.494552807773, 0.494552807773]
+PASS 1.855 L < 1
+RESULT: PASS

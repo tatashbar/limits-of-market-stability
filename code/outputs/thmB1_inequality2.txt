@@ -1,0 +1,16 @@
+1. Exact identities
+PASS U + 2q = Z (exact)
+PASS L(S_1) = (q + md)/U (exact)
+PASS Re S_2 = -1/U + qZ/U^2 and Im S_2 = md Z/U^2 (exact): S_2 = -1/U where Z = 0
+PASS U - (m^2 - 1)/2 = Z/2 (exact): R_k = U(u_k, H_k) = ((u_k/H_k)^2 - 1)/2
+PASS -1/lambda = (-s + i d)/m, so L(-1/lambda) = (d - s)/m (exact)
+2-3. Cells
+PASS k = 9: u_k in [1.1081253647631770742, 1.1081253647631770742], inside (1.10, 1.14)
+PASS k = 9: on [.1, 1.571] Z > 0 outside [1.10, 1.47]; where Z <= 0 is possible: L(S_1) > -1/R_k, (d - s - sqrt2 U^(-3/2))/m > -1/R_k, and L(S_2) > -1/R_k outside [1.10, 1.14] (92 cells; printed 92)
+PASS k = 9: dZ/dt < 0 and dL(S_2)/dt > 0 on [1.10, 1.14] (8 cells; printed 8)
+PASS k = 9: at (u_k, H_k): Z and L(S_2) + 1/R_k contain 0 (equality case)
+PASS k = 10: u_k in [1.1082258791418382834, 1.1082258791418382834], inside (1.10, 1.14)
+PASS k = 10: on [.1, 1.571] Z > 0 outside [1.10, 1.47]; where Z <= 0 is possible: L(S_1) > -1/R_k, (d - s - sqrt2 U^(-3/2))/m > -1/R_k, and L(S_2) > -1/R_k outside [1.10, 1.14] (91 cells; printed 91)
+PASS k = 10: dZ/dt < 0 and dL(S_2)/dt > 0 on [1.10, 1.14] (8 cells; printed 8)
+PASS k = 10: at (u_k, H_k): Z and L(S_2) + 1/R_k contain 0 (equality case)
+RESULT: PASS

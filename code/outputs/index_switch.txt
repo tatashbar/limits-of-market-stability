@@ -1,0 +1,15 @@
+PASS delta = 1.5 (4s* = 20.957678): at n = 9274 the best crossing index is 21 (envelope check holds)
+PASS delta = 1.5 (4s* = 20.957678): at n = 9275 the best crossing index is 20 (envelope check holds)
+PASS delta = 1.5: V_20 - V_21 changes sign once on a grid of 23 sizes in [6000, 24000], between n = 9274 and 9275
+PASS delta = 1.5: first-order onset estimate (15s*^2 - 4s*)/(d - 4s*) = 9234.43, within 3% of 9275
+PASS delta = 3.0 (4s* = 22.90723): at n = 5098 the best crossing index is 23 (envelope check holds)
+PASS delta = 3.0 (4s* = 22.90723): at n = 5099 the best crossing index is 22 (envelope check holds)
+PASS delta = 3.0: V_22 - V_23 changes sign once on a grid of 23 sizes in [3000, 10000], between n = 5098 and 5099
+PASS delta = 3: first-order onset estimate (15s*^2 - 4s*)/(d - 4s*) = 5055.92, within 3% of 5099
+PASS delta = 1.2002071 (4s* = 1.0): at n = 57791 the best crossing index is 1 (envelope check holds)
+PASS delta = 1.2002071 (4s* = 1.0): at n = 57792 the best crossing index is 0 (envelope check holds)
+PASS delta = 1.2002071: V_0 - V_1 changes sign once on a grid of 23 sizes in [30000, 100000], between n = 57791 and 57792
+PASS 4s* = 1: (V_0 - V_1) n^5 = 0.00555519 at n = 2x10^5 and 0.00668386 at 4x10^5, rising toward 1/128 = .0078125
+     switch points: 1.5: index 21 up to n = 9274, index 20 from n = 9275; 3: index 23 up to n = 5098, index 22 from n = 5099; 4s*=1: index 1 up to n = 57791, index 0 from n = 57792
+PASS switch points of the asymptotic index: 9274/9275 (delta = 1.5), 5098/5099 (delta = 3), 57791/57792 (4s* = 1)
+RESULT: PASS

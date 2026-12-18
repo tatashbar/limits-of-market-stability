@@ -1,0 +1,18 @@
+PASS Section 2.1: s = i a solves s + a exp(-s tau) = 0 at a tau = pi/2, and Re[(ds/dtau)^-1] = 1/a^2 there
+PASS equation (1): b(y) = (A - I) y
+PASS equation (1): Walras' law y^T z(y) = 0
+PASS Section 2.2: off-diagonal derivative A_ij/y_i
+PASS Section 2.2: own log-price derivative A_ii - (Ay)_i/y_i, = -(1 - A_ii) where Ay = y
+PASS Section 2.3: Euler-Lagrange equation of (2) at q = y_i is y'' - delta y' = -delta g B
+PASS equation (3): v = g int delta e^(-delta u) B(t+u) du solves v' - delta v = -delta g B (B = e^(kt))
+PASS Section 2.3: D(I-A) has a simple zero, other eigenvalues Re > 0, l^T D(I-A) = 0 (test, 300 random economies)
+PASS Theorem 3.1 proof, (M): (ds/dtau)^-1 = -1/s^2 - tau/s
+PASS Theorem 3.1 proof, (M): real part 1/w^2 at s = i w
+PASS Theorem 3.1 proof, (F): (ds/dtau)^-1 = -[1/s + 1/(s - delta) + tau]/s
+PASS Theorem 3.1 proof, (F): real part 1/w^2 + 1/(delta^2 + w^2) at s = i w
+PASS equation (5): at the lag H_delta the factor has the imaginary root i w (test, 200 random modes, both rules)
+PASS Theorem 3.1: two-point laws with all ages below H_delta have no root on i(0, w] (test)
+PASS Theorem 3.1: T_delta > T_infinity for every mode (test)
+PASS Section 3: H_delta decreases in m and increases in theta (test, 500 random pairs)
+PASS Theorem 3.1 proof: Re sqrt(delta^2 + 4 delta lambda) > delta, one root right of delta, one left of 0 (test)
+RESULT: PASS

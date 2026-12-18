@@ -1,0 +1,48 @@
+1. The constant c
+PASS c enclosed by a verified sign change: c in [2.24809737491367374279810275111, 2.24809737491367374279810275111] (width 1.43e-42)
+PASS printed bracket: c in (2.24809, 2.24810)
+PASS f(1) < 0
+PASS at c = 4 the arcsine argument is exactly 1, so f(4) = pi/2 - 3pi/10 > 0
+PASS d/dc of the arcsine argument = (c-1)/(2(1+2c)^(3/2)) > 0 on (1,4) (exact)
+PASS d/dc of sqrt(1+2c)/(1+c) = -c/((1+c)^2 sqrt(1+2c)) < 0 (exact): the zero c in (1,4) is unique
+PASS theta_* = H sqrt(1+2c) in (1.133, 1.134): [1.13376199014126, 1.13376199014126]
+PASS a = 1/H > 2: a in [2.06780301144528, 2.06780301144528]
+PASS a(a - 2) > .138: [0.1402032713, 0.1402032713]
+2. Small angles 0 < theta < theta_*
+PASS S = 1 + a theta (a theta - 2 sin theta) and S + 2x = 3 - 4 a theta sin theta + a^2 theta^2 (exact)
+PASS d(S + 2x)/dtheta = 2 a theta (a - 2(sin theta/theta + cos theta)) (exact)
+PASS 2(sin t/t + cos t) > a at t = 1.134 (the text: monotone, evaluate there)
+PASS also directly: 2(sin t/t + cos t) > a on 1133 cells covering [.001, 1.134] and on (0, .001]
+PASS (0,.28]: (1 + 8(.138) th^2)(1 - th^2) - 1 = th^2(.104 - 1.104 th^2) > 0 since .28^2 < .104/1.104 (exact)
+PASS 8(.138) = 1.104; S^8 >= (1 + .138 th^2)^8 >= 1 + 1.104 th^2 (Bernoulli)
+PASS [0, 0.28]: tan phi <= a theta/(1 - a theta^2) < tan(pi/4), so phi < pi/4
+PASS [0, 0.28]: (K - 1) phi + 2 theta < 2 pi with K = 8, so cos(theta + k phi) < cos theta for 3 <= k < K
+PASS [0.28, 0.44]: tan phi <= a theta/(1 - a theta^2) < tan(pi/3), so phi < pi/3
+PASS [0.28, 0.44]: (K - 1) phi + 2 theta < 2 pi with K = 6, so cos(theta + k phi) < cos theta for 3 <= k < K
+PASS [0.44, 0.63]: x >= 1 - a theta^2 > 0 so phi < pi/2
+PASS [0.44, 0.63]: (K - 1) phi + 2 theta < 2 pi with K = 4, so cos(theta + k phi) < cos theta for 3 <= k < K
+PASS dS/dtheta = 2a(a theta - sin theta - theta cos theta) > 0 on [.28, 1.134] (86 cells)
+PASS cells [l, l+.001] of [0.28, 0.44]: S(l)^6 cos^2(r) > 1 (160 cells; smallest lower end 1.0106181)
+PASS cells [l, l+.001] of [0.44, 0.63]: S(l)^4 cos^2(r) > 1 (190 cells; smallest lower end 1.0044202)
+PASS cells [l, l+.001] of [0.63, 1.134]: S(l)^3 cos^2(r) > 1 (504 cells; smallest lower end 1.0231519)
+PASS the cells reach 1.134 > theta_*, so (0, theta_*] is covered
+PASS test (floating point): Im z_k > 0 for 1 <= k <= 200 at 20001 angles in (0, theta_*) (min 3.47e-07)
+3. Large angles theta_* <= theta <= pi/2
+PASS F_1 = N/S and F_2 = F_1 + T/S^2 with N = -x - y, T = y^2 - x^2 - 2xy (exact)
+PASS Im z_1 = y/S and Im z_2 = y(S + 2x)/S^2 (exact)
+PASS F_1' > 0 on [1.133, pi/2], F_2' < 0 on [1.133, 1.2], F_2 < 2/5 on [1.2, pi/2], (2/5)a th - sin th + cos th > 0 and its square times S^3 > 2 on [1.133, pi/2] (438 base cells, printed 438; 438 accepted after bisection)
+PASS 2/5 < 1/c
+PASS theta_* > 1.133, so [theta_*, pi/2] is inside the certified range
+4. Endpoint identities
+PASS at theta_*: S = c and S + 2x = 0 (exact, from sin theta_* = (c+2)/(2 sqrt(1+2c)), a theta_* = sqrt(1+2c))
+PASS Re z_2 = -x/S + (y^2 - x^2)/S^2 (exact)
+PASS at theta_*: Im z_2 = y(S + 2x)/S^2 = 0 and Re z_2 = 1/S = 1/c (exact)
+PASS at pi/2: x = 1 - a pi/2 = -c, y = 0, F_1 = -x/x^2 = 1/c (exact)
+PASS interval containment at the enclosure of theta_*: S + 2x, S - c, z_2 - 1/c contain 0 (widths 1.9e-41, 1.4e-41, 1.2e-41)
+PASS (c - l)(1 - l)^2 - c = -l (l^2 - (c+2) l + (1+2c)) and (c - l)(1 - l) - c = l(l - 1 - c) (exact): three-state and two-state cycle modes
+PASS the lag of the three-cycle roots, asin(Re/|l|)/|l| with |l| = sqrt(1+2c), and of the real mode 1+c contain H
+5. Tests (floating point)
+PASS test: layered witnesses (real mode and two layers), n = 3..8, attain H (max deviation 1.2e-15)
+PASS test: 30000 random split economies, n = 3..8: min lag/H = 1.0000000000
+PASS test: local minimisation of the lag from 120 starts (n = 3, 4, 5): min lag/H = 1.0000000000
+RESULT: PASS

@@ -1,0 +1,5 @@
+PASS marked optimum: the curves meet at v = [0.2938014986, 0.2938014986] with value [0.6848004624, 0.6848004624] (marked .29380 and .6848; interval)
+PASS left panel at v = 0: cycle [0.60459979, 0.60459979] (.6046), pair pi/4 (interval)
+PASS right panel end values 0.02173, 0.69062, 10.06932 (Section 10 prints .02173, .69062, 10.06932; enclosed by intervals in code/time_domain/time_domain_checks.py)
+wrote paper/boundary.pdf
+RESULT: PASS

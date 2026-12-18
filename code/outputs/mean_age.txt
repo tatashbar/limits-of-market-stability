@@ -1,0 +1,17 @@
+PASS inequality (7) on the grid, with equality at x = gamma (test)
+PASS chord law: 0 <= a <= 1, 0 < beta < pi, second target never better (test, 2000 random modes)
+PASS Theorem 4.1 (M): min over omega of the chord mean equals theta/m (test, 40 random modes)
+PASS (9) holds on the grid theta in [pi/3, pi/2] x eta_0 in (0, pi/2) (test)
+PASS proof of Theorem 4.1: the two identities of the second case (2000 random points)
+PASS A_gamma increasing and B_gamma decreasing on (0, pi) (grid)
+PASS B_{2pi/3}/A_{2pi/3} = [0.1640161, 0.1640161] < 1/6 < tan(pi/16) = [0.19891237, 0.19891237], B_{3pi/4} = [-0.0240323, -0.0240323] < 0 (interval)
+PASS the same with pi in [3.14159, 3.14160] and sqrt3 in [1.73205, 1.73206], as printed (interval)
+PASS (1 - sin theta)/cos theta = tan(pi/16) at theta = 3pi/8 (interval)
+PASS Theorem 4.1 (F), theta >= pi/3: exact modal mean radius (8) equals H_delta (test, 25 random modes)
+PASS a small-angle mode (Section 8.5 data) has mean radius 5.329832121 < H_delta = 5.331459526
+     L = 100.0: stable root s = (-0.061290588 + 0.031316454j)
+     L = 1.0e+3: stable root s = (-0.0085063212 + 0.0031416461j)
+     L = 1.0e+4: stable root s = (-0.0010818443 + 0.00031416931j)
+     L = 1.0e+5: stable root s = (-0.00013122205 + 3.1416122e-5j)
+PASS remark after Theorem 4.1: a stable root tends to the imaginary axis as L grows (both rules)
+RESULT: PASS
