@@ -2,7 +2,7 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-The Limits of Economic Policy — Research Series, Paper VI. The series has seven papers, all work in progress; for the most recent version of each, check its GitHub repository:
+The Limits of Economic Policy — Research Series, Paper VI. The series has eight papers, all work in progress; for the most recent version of each, check its GitHub repository:
 
 - Paper I: [The Limits of Economic Reform: Political Implementability, Private Information, and Credible Compensation](https://github.com/tatashbar/limits-of-economic-reform), DOI 10.5281/zenodo.25374272
 - Paper II: [The Limits of Rational Expectations: Belief Misspecification, Equilibrium Robustness, Learning, and Welfare](https://github.com/tatashbar/limits-of-rational-expectations), DOI 10.5281/zenodo.25374124
@@ -11,13 +11,20 @@ The Limits of Economic Policy — Research Series, Paper VI. The series has seve
 - Paper V: [The Predictive Limits of Nash Equilibrium: Learning, Information, and Equilibrium Selection](https://github.com/tatashbar/predictive-limits-of-nash-equilibrium), DOI 10.5281/zenodo.25400049
 - Paper VI (this repository): [The Limits of Market Stability: General Equilibrium and Optimal Price Adjustment under Information Delays](https://github.com/tatashbar/limits-of-market-stability), DOI 10.5281/zenodo.25400051
 - Paper VII: [The Limits of Mechanism Design: Communication Constraints, Payment Caps, and Welfare in Multi-Item Auctions](https://github.com/tatashbar/limits-of-mechanism-design), DOI 10.5281/zenodo.25400054
+- Paper VIII: [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment), DOI 10.5281/zenodo.25435012
 
-Tohid Atashbar. Version 1.0, 18 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25400051 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25400052
+Tohid Atashbar. Version 1.1, 19 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25400051 (all versions). Version 1.1: (added after the release)
 
 ## What this is
 
 A paper (`paper/limits_of_market_stability.pdf`, with its LaTeX source `paper/limits_of_market_stability.tex`, one file with the reference list inside, and its figure `paper/boundary.pdf`), twenty-nine programs that check the numbers of the paper, carry out the computer-assisted parts of its proofs and test its theorems on examples (in `code/`, with three shared modules in `code/lib/`), and their saved outputs (`code/outputs/`, including the table of cells `code/outputs/bridge_cells.csv` that one program writes).
+
+## Changes in version 1.1
+
+Paper VIII of the series is named in the first-page footnote and in the paragraph on the series, and the abstract now counts eight papers; the paragraph on the series also gives the DOIs of Papers IV to VIII. No result changed.
+
+Version 1.0 remains available under the DOI https://doi.org/10.5281/zenodo.25400052.
 
 ## The question
 
