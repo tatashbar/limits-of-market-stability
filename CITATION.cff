@@ -5,16 +5,15 @@ authors:
   - family-names: "Atashbar"
     given-names: "Tohid"
     orcid: "https://orcid.org/0009-0006-9907-2777"
-version: "1.1"
-doi: "10.5281/zenodo.25435503"
-date-released: "2026-12-19"
+version: "1.2"
+date-released: "2026-12-23"
 license: CC-BY-4.0
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25400051"
     description: "All versions"
 repository-code: "https://github.com/tatashbar/limits-of-market-stability"
-abstract: "The Limits of Economic Policy \u2014 Research Series, Paper VI. How should a fixed budget of price-adjustment speed be divided among markets when sellers see their orders late and the spending network is unknown? We study local price adjustment in Cobb-Douglas exchange economies with order reports of a common random age, under myopic or discounted forward-looking pricing. For a fixed economy we give the exact delay at which local convergence fails; for myopic pricing it is known. In three goods we find, under both rules, the exact worst case over all spending networks and the optimal speeds. For myopic pricing and three or more goods, the unique optimal speeds make one market faster and all others equal. The optimal speed ratio is about 2.25 up to nine goods, 2.01 from ten to 89 and 1.05 at 90; asymptotically the guaranteed lag exceeds the equal-speed value by pi^4/(9n^3) time units. From four goods on the proof is computer-assisted. The myopic results hold for a fixed lag, an age cap or a mean-age bound. Under forward pricing we give the sharp equal-speed bound in every dimension and, for discount rates at or above a critical value, the optimal speeds for sufficiently many goods, with no explicit threshold. This is Paper VI of the series \"The Limits of Economic Policy\", which has eight papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed."
+abstract: "The Limits of Economic Policy \u2014 Research Series, Paper VI. How should a fixed budget of price-adjustment speed be divided among markets when sellers see their orders late and the spending network is unknown? We study local price adjustment in Cobb-Douglas exchange economies with order reports of a common random age, under myopic or discounted forward-looking pricing. For a fixed economy we give the exact delay at which local convergence fails; for myopic pricing it is known. In three goods we find, under both rules, the exact worst case over all spending networks and the optimal speeds. For myopic pricing and three or more goods, the unique optimal speeds make one market faster and all others equal. The optimal speed ratio is about 2.25 up to nine goods, 2.01 from ten to 89 and 1.05 at 90; asymptotically the guaranteed lag exceeds the equal-speed value by pi^4/(9n^3) time units. From four goods on the proof is computer-assisted. The myopic results hold for a fixed lag, an age cap or a mean-age bound. Under forward pricing we give the sharp equal-speed bound in every dimension and, for discount rates at or above a critical value, the optimal speeds for sufficiently many goods, with no explicit threshold. This is Paper VI of the series \"The Limits of Economic Policy\", which has eleven papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed."
 keywords:
   - "tâtonnement"
   - "reporting delays"
